@@ -1,0 +1,161 @@
+/*Reset*/
+* {
+    border: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/*Page styling*/
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgba(2, 44, 63, 0.829) ;
+    margin: 0px;
+    padding: 20px;
+    border: 2px gray;
+    border-radius: 5px;
+}
+.container{
+    border: 2px solid black;
+    border-radius: 10px;
+    background-color:rgba(6, 53, 75, 0.829);
+    margin: auto;
+    width: 600px;
+    padding-bottom: 40px;
+}
+
+/*Main heading*/
+h1 {
+    text-align: center;
+    color: rgb(248, 246, 246);
+    margin: 20px 0;
+}
+
+h2 {
+    margin: 10px 0;
+}
+
+/*Form styling*/
+#expenseForm {
+    background-color: rgba(241, 242, 243, 0.829);
+    padding: 20px;
+    margin: 20px auto;
+    
+    border-radius: 10px;
+}
+
+/*Input styling*/
+input {
+    margin:10px 0;
+    display: block;
+    box-sizing: border-box;
+    padding: 10px;
+    border: 2px solid black;
+    border-radius: 15px;
+    height: 40px;
+}
+
+/*button styling*/ 
+button{
+    background-color:rgb(31, 31, 150);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    max-width: 100%;
+}
+button:hover{
+    transition: 0.3s;
+    transform: scale(1.05);
+    background-color: rgb(7, 7, 48);
+
+}
+
+/*Table styling*/
+h3{
+    margin-top: 20px ;
+}
+#expenseList{
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+    width: 100%;
+    grid-template-columns: auto;
+    background-color: white;
+}
+
+tr,td{
+    padding: 20px;
+}
+tr,th{
+    background-color: rgba(15, 75, 136, 0.041);
+}
+
+hr{
+    width: 100%;
+    border: none;
+    height: 2px;
+    background-color: white;
+    margin: 20px 0;
+}
+
+/*summary container styling*/
+.summary-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.card-income{
+    background-color: rgb(171, 235, 171);
+    border: 3px rgb(130, 219, 89);
+    border-radius: 5px;
+    width: 250px;
+    height: 110px;
+    border-left: 5px solid green;
+    margin: 20px;
+    text-align: center;
+
+}
+.card-expense{
+    background-color: rgb(248, 127, 118);
+    border: 3px rgb(224, 79, 59);
+    border-radius: 5px;
+    width: 250px;
+    height: 110px;
+    border-left: 5px solid rgb(206, 20, 20);
+    margin: 20px; 
+    text-align: center;  
+}
+.card-balance{
+    background-color: rgb(100, 179, 189);
+    border: 3px rgb(28, 130, 148);
+    border-radius: 5px;
+    width: 250px;
+    height: 110px;
+    border-left: 5px solid rgb(4, 78, 107);
+    margin: 20px;  
+    text-align: center;  
+}
+.summary-container h3{
+    font-size: 25px;
+}
+p{
+    padding: 20px;
+    margin: auto;
+    font-size: 25px;
+}
+
+@media (max-width: 600px) {
+    container {
+        margin: auto;
+    }
+    #expenseForm {
+       grid-template-columns: 1fr;
+    }
+    h1 {
+        font-size: 24px;
+    }
+    #expenseList {
+        font-size: 12px;
+    }
+}

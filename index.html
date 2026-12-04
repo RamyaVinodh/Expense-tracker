@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tracker</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <div class="container">
+    <h1>Personal Finance Tracker</h1>
+    
+<hr>
+ <!--summary card container-->
+        <div class="summary-container">
+            <div class="card-income">
+                <h3>Total Income</h3>
+                <p>&#8377;<span id="totalIncome">0.00</span></p>
+            </div>
+            <div class="card-expense">
+                <h3>Total Expense</h3>
+                <p>&#8377;<span id="totalExpense">0.00</span></p>
+            </div>
+            <div class="card-balance">
+                <h3>Net Balance</h3>
+                <p>&#8377;<span id="netBalance">0.00</span></p>
+            </div>
+        </div>
+
+    <form id="expenseForm">
+        <h2>Add New Expense</h2>
+        
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter Name" required>
+
+        <label for="expencename">Expense Name</label>
+        <input type="text" id="expenseName" name="expensename" placeholder="Examble:Groceries" required>
+
+        <label for="catogory">Catagory</label>
+        <input type="catagory" id="catagory" name="catagory" placeholder="Example:Food" required>
+
+        <label for="amount">Amount</label>
+        <input type="number" id="amount" name="amount" placeholder="Enter Amount" required>
+
+        <label for="paymentmethod">Payment Method</label>
+        <input type="paymentmethd" id="paymentmethod" name="paymentmethd" placeholder="Cash/UPI/Card" required>
+
+        <label for="date">Date</label>
+        <input type="date" id="date" name="date" placeholder="Select date" required>
+
+        <button type="submit">+ Add Expense</button>
+        <button type="reset">Reset Form</button>
+   
+    <hr>
+
+    <table id="expenseList">
+        <h3>Expense List</h3>
+        <tr>
+            <th>Date</th>
+            <th>Expense Name</th>
+            <th>Amount</th>
+            <th>Action</th>
+        </tr>
+    </table>
+    </div>
+    </form>
+    <script src="script.js"></script>
+</body>
+</html>
