@@ -1,3 +1,0 @@
-My Expense tracker project
-Learning Git workflow
-
