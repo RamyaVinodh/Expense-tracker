@@ -12,3 +12,6 @@ jobs:
 
       - name: Display message
         run: echo "Code downloded successfully"
+
+      - name: Check JavaScript Code
+        run: node --check script.js
