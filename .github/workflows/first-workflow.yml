@@ -8,7 +8,7 @@ jobs:
 
     steps:
       - name: checkout code
-        uses: actions/checkuot@v4
+        uses: actions/checkout@v4
 
       - name: Display message
         run: echo "Code downloded successfully"
