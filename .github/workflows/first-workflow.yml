@@ -6,6 +6,6 @@ jobs:
   build:
     runs-on: ubuntu-latest
 
-steps:
-  -name: Display message
-   run: echo "Hello DevOps"
+    steps:
+      -name: Display message
+      run: echo "Hello DevOps"
