@@ -77,4 +77,4 @@ let totalExpense = 0;
     totalExpense += amt;
     updateMonitor();
 
- })
+ }
