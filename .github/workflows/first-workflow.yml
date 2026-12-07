@@ -1,11 +1,11 @@
 name: My first Workflow
 
-on: pusg
+on: push
 
 jobs:
   build:
     runs-on: ubuntu-latest
 
     steps:
-      -name: Display message
-      run: echo "Hello DevOps"
+      - name: Display message
+        run: echo "Hello DevOps"
